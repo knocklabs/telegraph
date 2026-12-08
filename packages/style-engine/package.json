@@ -38,7 +38,7 @@
   },
   "dependencies": {
     "@telegraph/tokens": "workspace:^",
-    "postcss": "^8.5.33"
+    "postcss": "^8.5.34"
   },
   "devDependencies": {
     "@knocklabs/typescript-config": "^0.0.2",
