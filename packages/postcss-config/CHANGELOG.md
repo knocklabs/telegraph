@@ -1,5 +1,13 @@
 # @telegraph/postcss-config
 
+## 0.1.18
+
+### Patch Changes
+
+- [#1069](https://github.com/knocklabs/telegraph/pull/1069) [`55a4bdd`](https://github.com/knocklabs/telegraph/commit/55a4bdd0705a6a3c2a19c8e7583420f32a9f01ac) Thanks [@dependabot](https://github.com/apps/dependabot)! - chore(deps): bump postcss from 8.5.32 to 8.5.33
+
+- [#1071](https://github.com/knocklabs/telegraph/pull/1071) [`dea6d7e`](https://github.com/knocklabs/telegraph/commit/dea6d7edfa32c85b48f88b94302f4f6d43f56b10) Thanks [@dependabot](https://github.com/apps/dependabot)! - chore(deps): bump postcss from 8.5.33 to 8.5.34
+
 ## 0.1.17
 
 ### Patch Changes
