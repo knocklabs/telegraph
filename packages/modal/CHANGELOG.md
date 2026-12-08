@@ -1,5 +1,13 @@
 # @telegraph/modal
 
+## 0.8.3
+
+### Patch Changes
+
+- [#1064](https://github.com/knocklabs/telegraph/pull/1064) [`fed48d9`](https://github.com/knocklabs/telegraph/commit/fed48d9b6374cfd048ec90e2bc92b1cb8d1bce6f) Thanks [@dependabot](https://github.com/apps/dependabot)! - chore(deps): bump motion from 13.5.0 to 14.12.0
+- Updated dependencies [[`55a4bdd`](https://github.com/knocklabs/telegraph/commit/55a4bdd0705a6a3c2a19c8e7583420f32a9f01ac), [`dea6d7e`](https://github.com/knocklabs/telegraph/commit/dea6d7edfa32c85b48f88b94302f4f6d43f56b10)]:
+  - @telegraph/style-engine@0.4.7
+
 ## 0.8.2
 
 ### Patch Changes
