@@ -206,9 +206,8 @@ type WithRootSharedProps<Props> = RootChildrenProps & RootSharedProps & Props;
 export type RootProps<V extends ComboboxValue = string> =
   | WithRootSharedProps<InferredSelectionProps<V>>
   | (V extends string
-      ?
-          | WithRootSharedProps<SingleSelectionProps>
-          | WithRootSharedProps<NoSelectionProps>
+      ? | WithRootSharedProps<SingleSelectionProps>
+        | WithRootSharedProps<NoSelectionProps>
       : never)
   | (V extends Array<string>
       ? WithRootSharedProps<MultipleSelectionProps>

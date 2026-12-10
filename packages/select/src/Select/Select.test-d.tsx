@@ -1,5 +1,5 @@
-import type { Dispatch, SetStateAction } from "react";
 import { forwardRef } from "react";
+import type { Dispatch, SetStateAction } from "react";
 import { describe, expectTypeOf, it } from "vitest";
 
 import { Select } from ".";
