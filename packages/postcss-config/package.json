@@ -22,7 +22,7 @@
     "@telegraph/tokens": "workspace:^",
     "autoprefixer": "^10.5.4",
     "postcss": "^8.5.34",
-    "postcss-custom-media": "^11.0.6",
+    "postcss-custom-media": "^12.0.4",
     "postcss-discard-empty": "^8.0.1"
   },
   "devDependencies": {
