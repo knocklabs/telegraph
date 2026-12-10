@@ -3,8 +3,8 @@ import React from "react";
 import { describe, expect, expectTypeOf, it } from "vitest";
 import { axe, expectToHaveNoViolations } from "vitest.axe";
 
-import type { TextProps } from "./Text";
 import { Text } from "./Text";
+import type { TextProps } from "./Text";
 
 describe("Text", () => {
   it("should render without a11y issues", async () => {

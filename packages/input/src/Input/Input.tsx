@@ -1,10 +1,10 @@
 import { useComposedRefs } from "@telegraph/compose-refs";
+import { TgphSlot } from "@telegraph/helpers";
 import type {
   PolymorphicProps,
   Required,
   TgphElement,
 } from "@telegraph/helpers";
-import { TgphSlot } from "@telegraph/helpers";
 import { Stack, type StackProps } from "@telegraph/layout";
 import { Text, type TextProps } from "@telegraph/typography";
 import {

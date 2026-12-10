@@ -5,11 +5,11 @@ import { describe, expect, it, vi } from "vitest";
 
 import { axe, expectToHaveNoViolations } from "../../../../vitest/axe";
 
+import { Toggle } from "./Toggle";
 import type {
   DefaultProps as ToggleProps,
   RootProps as ToggleRootProps,
 } from "./Toggle";
-import { Toggle } from "./Toggle";
 
 describe("Toggle", () => {
   it("is accessible", async () => {
