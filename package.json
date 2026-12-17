@@ -88,7 +88,7 @@
     "@testing-library/user-event": "^14.6.8",
     "@vitest/browser": "5.1.2",
     "@vitest/browser-playwright": "5.0.5",
-    "@vitest/coverage-v8": "5.0.5",
+    "@vitest/coverage-v8": "5.1.2",
     "husky": "^9.1.7",
     "jsdom": "^30.0.1",
     "lint-staged": "^17.6.3",
