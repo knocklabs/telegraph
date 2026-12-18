@@ -1,5 +1,11 @@
 # @telegraph/vite-config
 
+## 0.1.9
+
+### Patch Changes
+
+- [#1080](https://github.com/knocklabs/telegraph/pull/1080) [`ecd50a4`](https://github.com/knocklabs/telegraph/commit/ecd50a4239498575f2e50ed0857b3188de0855f4) Thanks [@dependabot](https://github.com/apps/dependabot)! - chore(deps): bump vite from 8.3.5 to 8.3.7
+
 ## 0.1.8
 
 ### Patch Changes
