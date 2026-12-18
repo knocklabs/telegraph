@@ -1,5 +1,11 @@
 # @telegraph/postcss-config
 
+## 0.1.19
+
+### Patch Changes
+
+- [#1072](https://github.com/knocklabs/telegraph/pull/1072) [`65a05f5`](https://github.com/knocklabs/telegraph/commit/65a05f548c1c81de5ec3d9cb9824f99be35d27db) Thanks [@dependabot](https://github.com/apps/dependabot)! - chore(deps): bump postcss-custom-media from 11.0.6 to 12.0.4
+
 ## 0.1.18
 
 ### Patch Changes
