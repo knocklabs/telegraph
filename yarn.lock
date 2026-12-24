@@ -2845,7 +2845,7 @@ __metadata:
     "@telegraph/vite-config": "workspace:^"
     "@types/react": "npm:^19.3.0"
     clsx: "npm:^2.1.1"
-    lucide-react: "npm:^1.23.0"
+    lucide-react: "npm:^1.93.0"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     typescript: "npm:^6.0.2"
@@ -2870,7 +2870,7 @@ __metadata:
     "@telegraph/typography": "workspace:^"
     "@telegraph/vite-config": "workspace:^"
     "@types/react": "npm:^19.3.0"
-    lucide-react: "npm:^1.23.0"
+    lucide-react: "npm:^1.93.0"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     typescript: "npm:^6.0.2"
@@ -2901,7 +2901,7 @@ __metadata:
     "@telegraph/typography": "workspace:^"
     "@telegraph/vite-config": "workspace:^"
     "@types/react": "npm:^19.3.0"
-    lucide-react: "npm:^1.23.0"
+    lucide-react: "npm:^1.93.0"
     motion: "npm:^14.12.0"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
@@ -2966,7 +2966,7 @@ __metadata:
     "@telegraph/postcss-config": "workspace:^"
     "@telegraph/vite-config": "workspace:^"
     "@types/react": "npm:^19.3.0"
-    lucide-react: "npm:^1.23.0"
+    lucide-react: "npm:^1.93.0"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     typescript: "npm:^6.0.2"
@@ -3006,7 +3006,7 @@ __metadata:
     "@telegraph/vite-config": "workspace:^"
     "@types/react": "npm:^19.3.0"
     clsx: "npm:^2.1.1"
-    lucide-react: "npm:^1.23.0"
+    lucide-react: "npm:^1.93.0"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     typescript: "npm:^6.0.2"
@@ -3053,7 +3053,7 @@ __metadata:
     "@telegraph/typography": "workspace:^"
     "@telegraph/vite-config": "workspace:^"
     "@types/react": "npm:^19.3.0"
-    lucide-react: "npm:^1.23.0"
+    lucide-react: "npm:^1.93.0"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     typescript: "npm:^6.0.2"
@@ -3099,7 +3099,7 @@ __metadata:
     "@telegraph/typography": "workspace:^"
     "@telegraph/vite-config": "workspace:^"
     "@types/react": "npm:^19.3.0"
-    lucide-react: "npm:^1.23.0"
+    lucide-react: "npm:^1.93.0"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     typescript: "npm:^6.0.2"
@@ -3124,7 +3124,7 @@ __metadata:
     "@telegraph/postcss-config": "workspace:^"
     "@telegraph/vite-config": "workspace:^"
     "@types/react": "npm:^19.3.0"
-    lucide-react: "npm:^1.23.0"
+    lucide-react: "npm:^1.93.0"
     motion: "npm:^14.12.0"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
@@ -3151,7 +3151,7 @@ __metadata:
     "@telegraph/typography": "workspace:^"
     "@telegraph/vite-config": "workspace:^"
     "@types/react": "npm:^19.3.0"
-    lucide-react: "npm:^1.23.0"
+    lucide-react: "npm:^1.93.0"
     motion: "npm:^14.12.0"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
@@ -3262,7 +3262,7 @@ __metadata:
     "@telegraph/truncate": "workspace:^"
     "@telegraph/vite-config": "workspace:^"
     "@types/react": "npm:^19.3.0"
-    lucide-react: "npm:^1.23.0"
+    lucide-react: "npm:^1.93.0"
     motion: "npm:^14.12.0"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
@@ -3359,7 +3359,7 @@ __metadata:
     "@telegraph/vite-config": "workspace:^"
     "@types/react": "npm:^19.3.0"
     clsx: "npm:^2.1.1"
-    lucide-react: "npm:^1.23.0"
+    lucide-react: "npm:^1.93.0"
     motion: "npm:^14.12.0"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
@@ -3406,7 +3406,7 @@ __metadata:
     "@telegraph/typography": "workspace:^"
     "@telegraph/vite-config": "workspace:^"
     "@types/react": "npm:^19.3.0"
-    lucide-react: "npm:^1.23.0"
+    lucide-react: "npm:^1.93.0"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     typescript: "npm:^6.0.2"
@@ -6212,12 +6212,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lucide-react@npm:^1.23.0":
-  version: 1.23.0
-  resolution: "lucide-react@npm:1.23.0"
+"lucide-react@npm:^1.93.0":
+  version: 1.93.0
+  resolution: "lucide-react@npm:1.93.0"
   peerDependencies:
+    "@types/react": "*"
     react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/1cb2108d81c9713e20dd1beb7b6ac5bfc17307d5f38388f84921cf6a124efb4b933c73929bede42f00bd08aa2df340b0904acdf4fb90206ccd52971e943e775b
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+  checksum: 10c0/e072455dca992455b08094887aa849d547b9cd2cf12a042fce38a69e2cda9d05a13fb212cb55580a56cc4974adc32617bf22ed5fc6f83f470e42b080450f7c70
   languageName: node
   linkType: hard
 
