@@ -36,7 +36,7 @@
     "@telegraph/compose-refs": "workspace:^",
     "@telegraph/helpers": "workspace:^",
     "@telegraph/layout": "workspace:^",
-    "motion": "^14.12.0"
+    "motion": "^15.0.3"
   },
   "devDependencies": {
     "@knocklabs/typescript-config": "^0.0.2",
