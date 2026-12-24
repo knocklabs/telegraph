@@ -2902,7 +2902,7 @@ __metadata:
     "@telegraph/vite-config": "workspace:^"
     "@types/react": "npm:^19.3.0"
     lucide-react: "npm:^1.23.0"
-    motion: "npm:^14.12.0"
+    motion: "npm:^15.0.3"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     typescript: "npm:^6.0.2"
@@ -3125,7 +3125,7 @@ __metadata:
     "@telegraph/vite-config": "workspace:^"
     "@types/react": "npm:^19.3.0"
     lucide-react: "npm:^1.23.0"
-    motion: "npm:^14.12.0"
+    motion: "npm:^15.0.3"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     typescript: "npm:^6.0.2"
@@ -3152,7 +3152,7 @@ __metadata:
     "@telegraph/vite-config": "workspace:^"
     "@types/react": "npm:^19.3.0"
     lucide-react: "npm:^1.23.0"
-    motion: "npm:^14.12.0"
+    motion: "npm:^15.0.3"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     typescript: "npm:^6.0.2"
@@ -3187,7 +3187,7 @@ __metadata:
     "@telegraph/postcss-config": "workspace:^"
     "@telegraph/vite-config": "workspace:^"
     "@types/react": "npm:^19.3.0"
-    motion: "npm:^14.12.0"
+    motion: "npm:^15.0.3"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     typescript: "npm:^6.0.2"
@@ -3263,7 +3263,7 @@ __metadata:
     "@telegraph/vite-config": "workspace:^"
     "@types/react": "npm:^19.3.0"
     lucide-react: "npm:^1.23.0"
-    motion: "npm:^14.12.0"
+    motion: "npm:^15.0.3"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     typescript: "npm:^6.0.2"
@@ -3332,7 +3332,7 @@ __metadata:
     "@telegraph/typography": "workspace:^"
     "@telegraph/vite-config": "workspace:^"
     "@types/react": "npm:^19.3.0"
-    motion: "npm:^14.12.0"
+    motion: "npm:^15.0.3"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     typescript: "npm:^6.0.2"
@@ -3360,7 +3360,7 @@ __metadata:
     "@types/react": "npm:^19.3.0"
     clsx: "npm:^2.1.1"
     lucide-react: "npm:^1.23.0"
-    motion: "npm:^14.12.0"
+    motion: "npm:^15.0.3"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     typescript: "npm:^6.0.2"
@@ -3445,7 +3445,7 @@ __metadata:
     "@telegraph/typography": "workspace:^"
     "@telegraph/vite-config": "workspace:^"
     "@types/react": "npm:^19.3.0"
-    motion: "npm:^14.12.0"
+    motion: "npm:^15.0.3"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     typescript: "npm:^6.0.2"
@@ -5363,13 +5363,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"framer-motion@npm:14.12.0":
-  version: 14.12.0
-  resolution: "framer-motion@npm:14.12.0"
+"framer-motion@npm:15.0.3":
+  version: 15.0.3
+  resolution: "framer-motion@npm:15.0.3"
   dependencies:
-    motion-dom: "npm:14.12.0"
-    motion-utils: "npm:14.7.0"
-    tslib: "npm:^2.4.0"
+    motion-dom: "npm:15.0.3"
+    motion-utils: "npm:15.0.0"
   peerDependencies:
     react: ^18.0.0 || ^19.0.0
     react-dom: ^18.0.0 || ^19.0.0
@@ -5381,7 +5380,7 @@ __metadata:
       optional: true
     remix:
       optional: true
-  checksum: 10c0/ee971f8000721c29404331e47ca01ecb3a800d15f111604c13f4f54e1dd9f973f5a00ec6fbcb438ca36b1eb92566a346dd9e633af7f817bef852553364abf9c4
+  checksum: 10c0/3ed5ab67bb31d3a3542f422a6286263b6adc99950a57a425506c195d41a5f45fdca6b7bd64fb12404ab35efeac6dc5d78ab951f7fa614a8d1f3bcfc4c181a503
   languageName: node
   linkType: hard
 
@@ -6469,28 +6468,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"motion-dom@npm:14.12.0":
-  version: 14.12.0
-  resolution: "motion-dom@npm:14.12.0"
+"motion-dom@npm:15.0.3":
+  version: 15.0.3
+  resolution: "motion-dom@npm:15.0.3"
   dependencies:
-    motion-utils: "npm:14.7.0"
-  checksum: 10c0/f1266899afe5e1fb87d273db2236ffac7fa7915b7fe0e31bd8dc284d3e9127d4fa201a610568afa7ef4f4e5f073ce239a5ef0b20490fc8dbfa6e4edb19b6f145
+    motion-utils: "npm:15.0.0"
+  checksum: 10c0/3b7aa1a03e300f83f5369e17184d2947fb394db1b528e74ea215071fd23aaddc566bc42be70ed4fa72778305bd7d1327263353576916f5a2094e2f62477d25df
   languageName: node
   linkType: hard
 
-"motion-utils@npm:14.7.0":
-  version: 14.7.0
-  resolution: "motion-utils@npm:14.7.0"
-  checksum: 10c0/99f4fff3c164998a053ae698f171858735631d4da980d27de67817899a708b2d6ba7246a8fb007b1d883dfd90ee06cfaa1dcfb55abb00511c8e169eb0bd14769
+"motion-utils@npm:15.0.0":
+  version: 15.0.0
+  resolution: "motion-utils@npm:15.0.0"
+  checksum: 10c0/caa96496d2ccfbfbcc4dc177a1629c50068d566dfcffe4217c4e5eccdcd54430e39ebae1252c068d4d882d5c7e981291b082b81995f8f27cd798c79cfd0e1b17
   languageName: node
   linkType: hard
 
-"motion@npm:^14.12.0":
-  version: 14.12.0
-  resolution: "motion@npm:14.12.0"
+"motion@npm:^15.0.3":
+  version: 15.0.3
+  resolution: "motion@npm:15.0.3"
   dependencies:
-    framer-motion: "npm:14.12.0"
-    tslib: "npm:^2.4.0"
+    framer-motion: "npm:15.0.3"
   peerDependencies:
     react: ^18.0.0 || ^19.0.0
     react-dom: ^18.0.0 || ^19.0.0
@@ -6502,7 +6500,7 @@ __metadata:
       optional: true
     remix:
       optional: true
-  checksum: 10c0/98780277cbaed1803375039e0dae4ebdf06ae5d3392aae4f19b6b5a308fcaae75d6e36fd040da62469e9459980d453d8e7274e3ffbc7c462042de9ad45263834
+  checksum: 10c0/6abfceb7e1fa554b3d82e5c8cbd6310ed29a903a59dfdb1e7150815d6bc1805ae1f6d868fc8e9db1e6c16c687b014208eefd2c6f2778a0285063bfbc5b25e914
   languageName: node
   linkType: hard
 
